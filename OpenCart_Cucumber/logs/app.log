@@ -1,0 +1,40 @@
+2025-08-29 13:18:30 [main] INFO  base.BaseClass - the user is on login page..
+2025-08-29 13:18:31 [main] INFO  base.BaseClass - Entering email id and password..
+2025-08-29 13:18:32 [main] INFO  base.BaseClass - Clicking login button...
+2025-08-29 13:18:33 [main] INFO  base.BaseClass - Redirecting to my account page
+2025-08-29 13:40:08 [main] INFO  base.BaseClass - the user is on login page..
+2025-08-29 13:40:09 [main] INFO  base.BaseClass - Entering email id and password..
+2025-08-29 13:40:10 [main] INFO  base.BaseClass - Clicking login button...
+2025-08-29 13:40:11 [main] INFO  base.BaseClass - Redirecting to my account page
+2025-08-29 13:42:18 [main] INFO  base.BaseClass - the user is on login page..
+2025-08-29 13:42:20 [main] INFO  base.BaseClass - Entering email id and password..
+2025-08-29 13:42:21 [main] INFO  base.BaseClass - Clicking login button...
+2025-08-29 13:42:22 [main] INFO  base.BaseClass - Redirecting to my account page
+2025-08-29 13:43:33 [main] INFO  base.BaseClass - the user is on login page..
+2025-08-29 13:43:34 [main] INFO  base.BaseClass - Entering email id and password..
+2025-08-29 13:43:35 [main] INFO  base.BaseClass - Clicking login button...
+2025-08-29 13:43:36 [main] INFO  base.BaseClass - Redirecting to my account page
+2025-08-29 13:45:25 [main] INFO  base.BaseClass - the user is on login page..
+2025-08-29 13:45:26 [main] INFO  base.BaseClass - Entering email id and password..
+2025-08-29 13:45:27 [main] INFO  base.BaseClass - Clicking login button...
+2025-08-29 13:45:28 [main] INFO  base.BaseClass - Redirecting to my account page
+2025-08-29 13:46:37 [main] INFO  base.BaseClass - the user is on login page..
+2025-08-29 13:46:38 [main] INFO  base.BaseClass - Entering email id and password..
+2025-08-29 13:46:39 [main] INFO  base.BaseClass - Clicking login button...
+2025-08-29 13:46:40 [main] INFO  base.BaseClass - Redirecting to my account page
+2025-08-29 13:50:57 [main] INFO  base.BaseClass - the user is on login page..
+2025-08-29 13:50:59 [main] INFO  base.BaseClass - Entering email id and password..
+2025-08-29 13:50:59 [main] INFO  base.BaseClass - Clicking login button...
+2025-08-29 13:51:01 [main] INFO  base.BaseClass - Redirecting to my account page
+2025-08-29 13:53:05 [main] INFO  base.BaseClass - the user is on login page..
+2025-08-29 13:53:07 [main] INFO  base.BaseClass - Entering email id and password..
+2025-08-29 13:53:08 [main] INFO  base.BaseClass - Clicking login button...
+2025-08-29 13:53:09 [main] INFO  base.BaseClass - Redirecting to my account page
+2025-08-29 13:54:31 [main] INFO  base.BaseClass - the user is on login page..
+2025-08-29 13:54:32 [main] INFO  base.BaseClass - Entering email id and password..
+2025-08-29 13:54:33 [main] INFO  base.BaseClass - Clicking login button...
+2025-08-29 13:54:35 [main] INFO  base.BaseClass - Redirecting to my account page
+2025-08-29 13:56:09 [main] INFO  base.BaseClass - the user is on login page..
+2025-08-29 13:56:11 [main] INFO  base.BaseClass - Entering email id and password..
+2025-08-29 13:56:12 [main] INFO  base.BaseClass - Clicking login button...
+2025-08-29 13:56:13 [main] INFO  base.BaseClass - Redirecting to my account page
